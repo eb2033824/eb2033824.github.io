@@ -6,12 +6,12 @@ Our robot used a two-wheel drive powered by a dual-motor with 4-inch rubber grip
 
 Our design shifted a lot during construction. We initially mounted our heavy battery pack high on the rear frame. Our biggest problem was that we could not install the motors right . It took us exactly seven full attempts to realize that we skipped a step, solving the issue. 
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/111bf105-1d29-46f4-a6af-2b0c458d0dc1" />
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/4fabc877-2fb5-49dd-ad6c-8cbae6d30ac6" />
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/6f12297a-5f53-4e19-ac7a-6e0e2cd27965" />
 
 Part 2: What You Learned
 
 This project deepened our understanding of mechanical traction and weight distribution. By shifting our battery package lower, we managed our robot's center of gravity, which eliminated chassis wobble and allowed the 4-inch wheels to maintain optimal friction against the slick field surface. In terms of problem solving, we mastered to stop look back to see if we missed something.
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/4fabc877-2fb5-49dd-ad6c-8cbae6d30ac6" />
-
 
 Part 3: Race Day
 
@@ -41,7 +41,6 @@ Our Team
 1 
 
 My team made good sharp turns in the first try and we beat the other team by 5 seconds. And the other team tried to do a sharp turn as well but crashed into the wall.  So we did a rematch and we were tied up at first but then the other team's robot crashed into my team's robot putting us a second behind giving them the win by a second.  
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/6f12297a-5f53-4e19-ac7a-6e0e2cd27965" />
 
 
 Part 4: What You Would Improve
