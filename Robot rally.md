@@ -49,3 +49,11 @@ Part 5: Teamwork and Your Contribution
 My specific role on the team was to find the parts that we needed and make sure that we are on the right track.
 
 We encountered a  disagreement over who was responsible for the worksheet and we worked it out with a rock paper sciss
+
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/111bf105-1d29-46f4-a6af-2b0c458d0dc1" />
+
+
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/4fabc877-2fb5-49dd-ad6c-8cbae6d30ac6" />
+
+
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/6f12297a-5f53-4e19-ac7a-6e0e2cd27965" />
