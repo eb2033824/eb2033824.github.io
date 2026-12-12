@@ -4,11 +4,17 @@ The main goal of Robo Rally was to drive through a winding race course using man
 Our robot used a two-wheel drive system powered by two motors and 4-inch rubber grip wheels. For navigation, everyone on our team test-drove the robot so we could figure out who was the best driver. We also used mostly plastic parts instead of metal to reduce the robot’s weight.
 
 Our design changed several times during construction. At first, we mounted our heavy battery pack high on the rear of the robot. One of our biggest problems was installing the motors correctly. It took us exactly seven attempts before we realized we had skipped a step. After figuring that out, we were finally able to install them successfully.
-​<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/6b7c16e5-60df-43d1-8272-34b1d19143d4" />
+​
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/6b7c16e5-60df-43d1-8272-34b1d19143d4" />
+
 We began to start making measurements for our track and we are taking measurements of the robot and table to see the width and length of both to see how we can make an accurate real life scale track
+
 <img width="512" height="288" alt="image (1)" src="https://github.com/user-attachments/assets/cf75e8bd-e959-4a91-9933-6fc7f74f4d6b" />
+
 We found the measurements for the track and we are using those measurements to make a real life version of the track enough to race two speed bots
+
 <img width="512" height="288" alt="image (2)" src="https://github.com/user-attachments/assets/adaa2961-4e68-4fe4-9151-d9bd4b9d55d5" />
+
 We drew the track how we envision it is going to be and we started building the track on the table to see how big and what things we have to modify about it
 
 Part 2: What You Learned
